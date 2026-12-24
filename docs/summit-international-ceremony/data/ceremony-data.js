@@ -15,7 +15,7 @@ window.CEREMONY_DATA = {
     academicSession: 'Academic Session 2025 – 2026',
     venueOrNote: 'Honoring Our Leadership, Coordinators & Dedicated Faculty',
     logo: 'assets/images/logo/summit-logo.png',
-    autoPlayIntervalMs: 2000
+    autoPlayIntervalMs: 5000
   },
 
   /**
