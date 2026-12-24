@@ -1,0 +1,1005 @@
+/* ==========================================================================
+   SUMMIT INTERNATIONAL — ANNUAL RESULT DAY & GRADUATION CEREMONY
+   Gala Ceremonial Presentation Stylesheet
+   ========================================================================== */
+
+:root {
+  --navy-deep: #040b1a;
+  --navy-mid: #091736;
+  --navy-card: rgba(11, 24, 56, 0.72);
+  --navy-glass: rgba(14, 30, 68, 0.58);
+
+  --gold-bright: #fae392;
+  --gold-primary: #d4af37;
+  --gold-deep: #9c7418;
+  --gold-border: rgba(212, 175, 55, 0.38);
+  --gold-glow: rgba(212, 175, 55, 0.25);
+
+  --ivory: #fbf8f1;
+  --ivory-muted: #d9d3c3;
+  --slate-light: #a6b4d0;
+  --emerald-accent: #18b88a;
+
+  --font-display: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--navy-deep);
+  color: var(--ivory);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ==========================================================================
+   AMBIENT ANIMATED BACKGROUND
+   ========================================================================== */
+
+.bg-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg-gradient {
+  position: absolute;
+  inset: -15%;
+  background:
+    radial-gradient(ellipse 75% 60% at 50% 15%, rgba(26, 56, 122, 0.48) 0%, transparent 70%),
+    radial-gradient(ellipse 65% 55% at 85% 85%, rgba(168, 124, 24, 0.16) 0%, transparent 65%),
+    radial-gradient(ellipse 65% 55% at 15% 85%, rgba(19, 64, 120, 0.28) 0%, transparent 65%),
+    linear-gradient(155deg, #030814 0%, #07132c 48%, #040b1c 100%);
+  animation: ambientShift 18s ease-in-out infinite alternate;
+}
+
+.bg-spotlight {
+  position: absolute;
+  top: -20%;
+  width: 52vw;
+  height: 140vh;
+  background: linear-gradient(
+    180deg,
+    rgba(250, 227, 146, 0.08) 0%,
+    rgba(212, 175, 55, 0.02) 45%,
+    transparent 80%
+  );
+  filter: blur(28px);
+  transform-origin: top center;
+}
+
+.bg-spotlight--left {
+  left: -8%;
+  transform: rotate(-18deg);
+  animation: beamSweepLeft 14s ease-in-out infinite alternate;
+}
+
+.bg-spotlight--right {
+  right: -8%;
+  transform: rotate(18deg);
+  animation: beamSweepRight 16s ease-in-out infinite alternate;
+}
+
+.bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(212, 175, 55, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 55, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.7) 25%, transparent 82%);
+}
+
+#particlesCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.bg-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 58%, rgba(2, 6, 15, 0.75) 100%);
+}
+
+/* ==========================================================================
+   APP SHELL & HEADER
+   ========================================================================== */
+
+.app-shell {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: clamp(14px, 2vw, 28px) clamp(20px, 3.5vw, 56px);
+}
+
+.ceremony-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  flex-shrink: 0;
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-logo-wrap {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, rgba(250, 227, 146, 0.5), rgba(156, 116, 24, 0.25));
+  box-shadow: 0 0 22px rgba(212, 175, 55, 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.brand-logo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+  background: rgba(6, 14, 34, 0.85);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brand-school {
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.35vw, 1.25rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  background: linear-gradient(90deg, #fae392, #d4af37, #fae392);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-event {
+  font-size: clamp(0.75rem, 0.95vw, 0.9rem);
+  color: var(--ivory-muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.section-pill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  backdrop-filter: blur(8px);
+}
+
+.slide-counter {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--slate-light);
+}
+
+/* ==========================================================================
+   MAIN SLIDE STAGE
+   ========================================================================== */
+
+.slide-stage {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: clamp(12px, 2vh, 28px) 0;
+}
+
+.slide {
+  position: relative;
+  width: 100%;
+  max-width: 1320px;
+  height: 100%;
+  max-height: 690px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(18px) scale(0.985);
+  transition:
+    opacity 0.4s var(--ease-cinematic),
+    transform 0.45s var(--ease-cinematic);
+}
+
+.slide.is-active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.slide.is-leaving {
+  opacity: 0;
+  transform: translateY(-16px) scale(1.015);
+}
+
+/* Decorative Ceremonial Frame Card */
+.ceremony-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 26px;
+  background: linear-gradient(
+    145deg,
+    rgba(13, 28, 66, 0.78) 0%,
+    rgba(7, 17, 42, 0.88) 100%
+  );
+  border: 1px solid var(--gold-border);
+  box-shadow:
+    0 30px 90px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(250, 227, 146, 0.2),
+    0 0 60px rgba(212, 175, 55, 0.08);
+  backdrop-filter: blur(18px);
+  padding: clamp(24px, 3.5vw, 52px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Ornamental Gold Corner Filigree */
+.ceremony-card::before,
+.ceremony-card::after {
+  content: '';
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  border-color: rgba(250, 227, 146, 0.45);
+  border-style: solid;
+  pointer-events: none;
+}
+
+.ceremony-card::before {
+  top: 16px;
+  left: 16px;
+  border-width: 2px 0 0 2px;
+  border-top-left-radius: 14px;
+}
+
+.ceremony-card::after {
+  bottom: 16px;
+  right: 16px;
+  border-width: 0 2px 2px 0;
+  border-bottom-right-radius: 14px;
+}
+
+.corner-ornament-tr,
+.corner-ornament-bl {
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  border-color: rgba(250, 227, 146, 0.45);
+  border-style: solid;
+  pointer-events: none;
+}
+
+.corner-ornament-tr {
+  top: 16px;
+  right: 16px;
+  border-width: 2px 2px 0 0;
+  border-top-right-radius: 14px;
+}
+
+.corner-ornament-bl {
+  bottom: 16px;
+  left: 16px;
+  border-width: 0 0 2px 2px;
+  border-bottom-left-radius: 14px;
+}
+
+/* ==========================================================================
+   STAGGERED ENTRANCE CHOREOGRAPHY
+   ========================================================================== */
+
+.slide [data-anim] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.42s var(--ease-cinematic),
+    transform 0.45s var(--ease-cinematic);
+}
+
+.slide.is-active [data-anim] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide.is-active [data-anim='1'] { transition-delay: 0.04s; }
+.slide.is-active [data-anim='2'] { transition-delay: 0.09s; }
+.slide.is-active [data-anim='3'] { transition-delay: 0.14s; }
+.slide.is-active [data-anim='4'] { transition-delay: 0.19s; }
+.slide.is-active [data-anim='5'] { transition-delay: 0.24s; }
+.slide.is-active [data-anim='6'] { transition-delay: 0.29s; }
+
+/* ==========================================================================
+   HERO / OPENING & CLOSING SLIDES
+   ========================================================================== */
+
+.hero-layout {
+  text-align: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.hero-crest-ring {
+  position: relative;
+  width: clamp(118px, 14vw, 172px);
+  height: clamp(118px, 14vw, 172px);
+  border-radius: 50%;
+  padding: 8px;
+  background: conic-gradient(
+    from 0deg,
+    rgba(250, 227, 146, 0.8),
+    rgba(156, 116, 24, 0.25),
+    rgba(250, 227, 146, 0.85),
+    rgba(156, 116, 24, 0.25),
+    rgba(250, 227, 146, 0.8)
+  );
+  box-shadow:
+    0 0 50px rgba(212, 175, 55, 0.3),
+    0 0 90px rgba(212, 175, 55, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulseHalo 4.5s ease-in-out infinite;
+}
+
+.hero-crest-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #0e204b 0%, #050d21 100%);
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-crest-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hero-eyebrow {
+  font-size: clamp(0.78rem, 1.05vw, 0.96rem);
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.1vw, 3.85rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: 0.05em;
+  background: linear-gradient(
+    110deg,
+    #fff7dc 10%,
+    #fae392 32%,
+    #d4af37 52%,
+    #fff7dc 72%,
+    #d4af37 92%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 6.5s linear infinite;
+  max-width: 960px;
+}
+
+.hero-subtitle {
+  font-family: var(--font-serif);
+  font-size: clamp(1.2rem, 2vw, 1.75rem);
+  font-style: italic;
+  color: var(--ivory-muted);
+  max-width: 780px;
+}
+
+.gold-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: min(420px, 75%);
+  margin: 4px auto;
+}
+
+.gold-divider span {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+}
+
+.gold-divider i {
+  width: 10px;
+  height: 10px;
+  background: var(--gold-bright);
+  transform: rotate(45deg);
+  box-shadow: 0 0 12px var(--gold-primary);
+}
+
+.hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.meta-chip {
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ivory);
+  letter-spacing: 0.04em;
+}
+
+/* ==========================================================================
+   MEMBER SLIDES (VICE PRINCIPAL, COORDINATORS, CLASS-WISE TEACHERS)
+   ========================================================================== */
+
+.member-layout {
+  display: grid;
+  grid-template-columns: minmax(250px, 370px) 1fr;
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* Left Portrait Column */
+.portrait-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.portrait-frame {
+  position: relative;
+  width: clamp(220px, 23vw, 320px);
+  aspect-ratio: 4 / 5;
+  border-radius: 24px;
+  padding: 6px;
+  background: linear-gradient(145deg, #fae392 0%, #d4af37 45%, #7c5b10 100%);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    0 0 42px rgba(212, 175, 55, 0.25);
+  overflow: hidden;
+}
+
+.portrait-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, rgba(255, 255, 255, 0.25) 0%, transparent 38%);
+  pointer-events: none;
+}
+
+.portrait-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 19px;
+  overflow: hidden;
+  background: linear-gradient(160deg, #102454 0%, #071026 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.portrait-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.portrait-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.portrait-monogram {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid rgba(250, 227, 146, 0.55);
+  background: rgba(212, 175, 55, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold-bright);
+  letter-spacing: 0.06em;
+}
+
+.portrait-placeholder span {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--slate-light);
+}
+
+.portrait-caption-badge {
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.2), rgba(250, 227, 146, 0.1));
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: var(--gold-bright);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* Right Details Column */
+.details-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.role-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.role-kicker--leadership {
+  background: linear-gradient(90deg, rgba(250, 227, 146, 0.24), rgba(212, 175, 55, 0.1));
+  border: 1px solid rgba(250, 227, 146, 0.65);
+  color: var(--gold-bright);
+}
+
+.role-kicker--coordinator {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.18), rgba(212, 175, 55, 0.12));
+  border: 1px solid rgba(125, 211, 252, 0.45);
+  color: #bae6fd;
+}
+
+.role-kicker--teacher {
+  background: linear-gradient(90deg, rgba(24, 184, 138, 0.2), rgba(212, 175, 55, 0.12));
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #a7f3d0;
+}
+
+.member-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.3vw, 3.05rem);
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--ivory);
+  letter-spacing: 0.03em;
+}
+
+.member-designation {
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.55rem);
+  font-weight: 600;
+  color: var(--gold-bright);
+  letter-spacing: 0.02em;
+}
+
+.member-accent-line {
+  width: 96px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--gold-bright), var(--gold-primary), transparent);
+}
+
+/* Info Grid (Qualification / Wing / Class / Experience / Subject) */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+}
+
+.info-tile {
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.info-tile-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--gold-primary);
+}
+
+.info-tile-value {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ivory);
+  line-height: 1.35;
+}
+
+/* Highlights / Responsibilities List */
+.highlights-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px 18px;
+}
+
+.highlights-list li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 0.96rem;
+  line-height: 1.45;
+  color: var(--ivory-muted);
+}
+
+.highlights-list li::before {
+  content: '✦';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold-primary);
+  font-size: 0.85rem;
+}
+
+/* Quote / Tribute / Message Box */
+.message-box {
+  position: relative;
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: rgba(212, 175, 55, 0.07);
+  border-left: 3px solid var(--gold-primary);
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.35vw, 1.25rem);
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--ivory);
+}
+
+/* Leadership Extra Prestige */
+.slide--leadership .ceremony-card {
+  background: linear-gradient(
+    145deg,
+    rgba(20, 38, 86, 0.84) 0%,
+    rgba(7, 17, 42, 0.92) 100%
+  );
+  border-color: rgba(250, 227, 146, 0.55);
+}
+
+.slide--leadership .portrait-frame {
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.65),
+    0 0 60px rgba(250, 227, 146, 0.32);
+}
+
+/* ==========================================================================
+   PROGRESS BAR & FLOATING CONTROLS
+   ========================================================================== */
+
+.progress-track {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  z-index: 20;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold-primary), var(--gold-bright));
+  box-shadow: 0 0 12px var(--gold-primary);
+  transition: width 0.4s ease;
+}
+
+.control-bar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(7, 16, 38, 0.85);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(14px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.control-bar.is-idle {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(14px);
+}
+
+.ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ivory);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.ctrl-btn svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.ctrl-btn:hover {
+  background: rgba(212, 175, 55, 0.22);
+  color: var(--gold-bright);
+}
+
+.ctrl-btn:active {
+  transform: scale(0.96);
+}
+
+.ctrl-btn--accent {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.28), rgba(156, 116, 24, 0.28));
+  border: 1px solid rgba(250, 227, 146, 0.45);
+  color: var(--gold-bright);
+}
+
+.ctrl-divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(212, 175, 55, 0.25);
+  margin: 0 2px;
+}
+
+/* ==========================================================================
+   SLIDE OVERVIEW MODAL
+   ========================================================================== */
+
+.overview-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.overview-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 16, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.overview-panel {
+  position: relative;
+  width: min(1100px, 94vw);
+  max-height: 85vh;
+  border-radius: 22px;
+  background: #08132d;
+  border: 1px solid var(--gold-border);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.overview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 26px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.overview-header h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--gold-bright);
+  letter-spacing: 0.06em;
+}
+
+.overview-header p {
+  font-size: 0.85rem;
+  color: var(--slate-light);
+  margin-top: 3px;
+}
+
+.overview-grid {
+  padding: 22px 26px;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+  gap: 14px;
+}
+
+.overview-item {
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  color: var(--ivory);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.overview-item:hover {
+  background: rgba(212, 175, 55, 0.14);
+  border-color: var(--gold-bright);
+  transform: translateY(-2px);
+}
+
+.overview-item.is-current {
+  background: rgba(212, 175, 55, 0.2);
+  border-color: var(--gold-bright);
+}
+
+.overview-item-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-primary);
+}
+
+.overview-item-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ivory);
+}
+
+.overview-item-sub {
+  font-size: 0.8rem;
+  color: var(--slate-light);
+}
+
+/* ==========================================================================
+   KEYFRAMES & RESPONSIVE RULES
+   ========================================================================== */
+
+@keyframes ambientShift {
+  0% { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.06) translate(-1.5%, -1.5%); }
+}
+
+@keyframes beamSweepLeft {
+  0% { transform: rotate(-22deg) translateX(0); opacity: 0.65; }
+  100% { transform: rotate(-10deg) translateX(4%); opacity: 0.95; }
+}
+
+@keyframes beamSweepRight {
+  0% { transform: rotate(22deg) translateX(0); opacity: 0.65; }
+  100% { transform: rotate(10deg) translateX(-4%); opacity: 0.95; }
+}
+
+@keyframes pulseHalo {
+  0%, 100% { box-shadow: 0 0 42px rgba(212, 175, 55, 0.28), 0 0 80px rgba(212, 175, 55, 0.12); }
+  50% { box-shadow: 0 0 60px rgba(250, 227, 146, 0.45), 0 0 110px rgba(212, 175, 55, 0.22); }
+}
+
+@keyframes goldShimmer {
+  0% { background-position: 0% center; }
+  100% { background-position: 220% center; }
+}
+
+@media (max-width: 900px) {
+  .member-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    overflow-y: auto;
+    padding-right: 4px;
+  }
+
+  .portrait-frame {
+    width: 175px;
+  }
+
+  .ceremony-card {
+    padding: 22px;
+  }
+
+  .ctrl-label {
+    display: none;
+  }
+}

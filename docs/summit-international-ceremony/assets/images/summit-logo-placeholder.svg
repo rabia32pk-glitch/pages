@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9E596"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7318"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13295B"/>
+      <stop offset="100%" stop-color="#071026"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Crest Ring -->
+  <circle cx="120" cy="120" r="110" fill="url(#navyGrad)" stroke="url(#goldGrad)" stroke-width="4"/>
+  <circle cx="120" cy="120" r="98" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.7"/>
+  <!-- Shield -->
+  <path d="M120 42 L175 66 V122 C175 162 120 192 120 192 C120 192 65 162 65 122 V66 Z" fill="#0B193C" stroke="url(#goldGrad)" stroke-width="3"/>
+  <!-- Summit Mountain Peaks -->
+  <path d="M78 140 L106 94 L122 118 L138 88 L162 140 Z" fill="url(#goldGrad)" opacity="0.92"/>
+  <path d="M106 94 L115 108 L98 112 Z" fill="#FFF8DC" opacity="0.65"/>
+  <path d="M138 88 L148 106 L128 108 Z" fill="#FFF8DC" opacity="0.65"/>
+  <!-- Star above Summit -->
+  <polygon points="120,56 123.5,64 132,64.8 125.5,70.5 127.5,79 120,74.5 112.5,79 114.5,70.5 108,64.8 116.5,64" fill="#F9E596"/>
+  <!-- Banner Text -->
+  <text x="120" y="164" text-anchor="middle" fill="#F9E596" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="2">SUMMIT</text>
+  <text x="120" y="177" text-anchor="middle" fill="#D4AF37" font-family="Arial, sans-serif" font-size="7.5" letter-spacing="2.2">INTERNATIONAL</text>
+</svg>
