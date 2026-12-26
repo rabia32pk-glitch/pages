@@ -334,7 +334,157 @@ window.CEREMONY_DATA = {
         'Building strong literacy skills, creative writing, and student confidence'
       ],
       message: 'Guiding every student toward clear expression and lifelong learning.'
+    },
+    {
+      className: 'Early Year 3',
+      name: 'Miss Laiba',
+      designation: 'Co-Teacher — Early Year 3',
+      photo: 'assets/images/members/co-teacher-early-year-3-laiba.jpg',
+      captionBadge: 'Early Year 3 • Co-Teacher',
+      details: [
+        { label: 'Class Assigned', value: 'Early Year 3' },
+        { label: 'Role', value: 'Co-Teacher' },
+        { label: 'Department', value: 'Early Years Department' }
+      ],
+      highlights: [
+        'Supporting Early Year 3 learning, care, and classroom readiness'
+      ],
+      message: 'Guiding young learners with warmth, patience, and encouragement.'
     }
+  ],
+
+  /**
+   * 4. STUDENTS (Displayed after Teachers, 6 students per slide)
+   * Supports both merit/result cards (position, roll, fatherName, marks, percentage, grade)
+   * and optional portrait photo cards (photo).
+   */
+  students: [
+    // Pre-Nursery – A (PN) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Pre-Nursery – A (PN)', position: '1st', roll: '07', name: 'Abdullah Ahmad', fatherName: 'M Mubarik Boota', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '1st', roll: '04', name: 'Abeera', fatherName: 'Usama Zaheer', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '1st', roll: '03', name: 'Ayan Ifthakar', fatherName: 'Ifthakar Ahmad', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '1st', roll: '20', name: 'Essa Zubair', fatherName: 'Zubair Shoukat', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '1st', roll: '19', name: 'Faiq Ali', fatherName: 'M Shahid', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '1st', roll: '13', name: 'Marwa Fatima', fatherName: 'Zahid Rasool', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '1st', roll: '06', name: 'Zoya Bisharat', fatherName: 'Bisharat Ali', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '2nd', roll: '08', name: 'Azlan Waqas', fatherName: 'M Waqas', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '2nd', roll: '17', name: 'Moosa Zulafqar', fatherName: 'M Zulafqar', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '3rd', roll: '12', name: 'Abrish Fatima', fatherName: 'Asif Ali', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '3rd', roll: '22', name: 'Afra Fatima', fatherName: 'Rao Amjad Ali', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '3rd', roll: '21', name: 'Anees Ur Rehman', fatherName: 'Moazzam Ali', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '3rd', roll: '01', name: 'Eman Fatima', fatherName: 'M Arslan', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '3rd', roll: '25', name: 'Zohan Imran', fatherName: 'Muhammad Imran', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '4th', roll: '02', name: 'Abdul Hadi', fatherName: 'Usman Razaq', marks: '247 / 250', percentage: '98.8%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '4th', roll: '26', name: 'Maha Misal', fatherName: 'Waqar Azeem', marks: '247 / 250', percentage: '98.8%', grade: 'A+' },
+    { className: 'Pre-Nursery – A (PN)', position: '4th', roll: '09', name: 'Moeeza Batool', fatherName: 'Rana M Saqib', marks: '247 / 250', percentage: '98.8%', grade: 'A+' },
+
+    // Pre-Nursery – B (PN) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Pre-Nursery – B (PN)', position: '1st', roll: '26', name: 'Ibrahim Jamshaid', fatherName: 'Muhammad Jamshaid Iqbal', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '1st', roll: '04', name: 'Ibrahim Sajid', fatherName: 'Muhammad Sajid', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '1st', roll: '10', name: 'Mirha Majid', fatherName: 'Majid Muneer', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '1st', roll: '37', name: 'Muhammad Shahmeer Adil', fatherName: 'Muhammad Adil', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '1st', roll: '15', name: 'Raees Usman', fatherName: 'Muhammad Usman', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '1st', roll: '39', name: 'Sehar Faisal', fatherName: 'Rana Faisal', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '1st', roll: '03', name: 'Shah Zaman', fatherName: 'Syed Jabbar Hassan', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '12', name: 'Abeeha Fatima', fatherName: 'Faisal Imran', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '09', name: 'Ahad Ali', fatherName: 'Adeel Arshad', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '32', name: 'Essa Shabaz', fatherName: 'Shahbaz Ali', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '16', name: 'Hassan Adeel', fatherName: 'Adeel Ahmad', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '40', name: 'Muhammad', fatherName: 'Ahmad Ali', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '38', name: 'Muhammad Abu Bakar', fatherName: 'Mudasser Iqbal', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '01', name: 'Sara Fatima', fatherName: 'Muhammad Sajid', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '06', name: 'Syed Abdullah Hassain', fatherName: 'Syed Shakeel Hussain', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '08', name: 'Yashfa Amir', fatherName: 'Hafiz Amir Nadeem', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '2nd', roll: '07', name: 'Zaryab Ali Dogar', fatherName: 'Sharafat Ali', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '02', name: 'Hamza Nadeem', fatherName: 'Muhammad Nadeem', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '13', name: 'Haram Usman', fatherName: 'Muhammad Usman', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '19', name: 'Mehmat Ali', fatherName: 'Ghulam Murtaza', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '14', name: 'Miral Fatima', fatherName: 'Muhammad Bilal Idrees', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '05', name: 'Mirha Dastager', fatherName: 'Ghulam Dastaghir', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '17', name: 'Muhammad Shamsham', fatherName: 'Muhammad Hassan', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '23', name: 'Muhammad Zohan', fatherName: 'Abdul Basit', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '34', name: 'Nawal Haider', fatherName: 'Haider Ali', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '18', name: 'Rizwa Fatima', fatherName: 'Muhammad Rizwan', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '20', name: 'Sultan Saeed', fatherName: 'Rizwan Saeed', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '31', name: 'Urwa Sajjad', fatherName: 'Sajjad Hassan', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '22', name: 'Yashfa Mudassir', fatherName: 'Muhammad Mudassir Aslam', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '3rd', roll: '11', name: 'Zohan Ahmad', fatherName: 'Asif Ali', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '4th', roll: '36', name: 'Abdul Momin', fatherName: 'Moazzam Ali', marks: '245 / 250', percentage: '98%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '4th', roll: '30', name: 'Meerab Shahzadi', fatherName: 'Muhammad Bilal', marks: '245 / 250', percentage: '98%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '4th', roll: '29', name: 'Muhammad Saad', fatherName: 'Muhammad Bilal', marks: '245 / 250', percentage: '98%', grade: 'A+' },
+    { className: 'Pre-Nursery – B (PN)', position: '4th', roll: '25', name: 'Usman Akhbar Khan', fatherName: 'Zaid Anwar Khan', marks: '245 / 250', percentage: '98%', grade: 'A+' },
+
+    // Nursery (NUR) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Nursery (NUR)', position: '1st', roll: '27', name: 'Abdul Ahad', fatherName: 'Faisal Iqbal Hanse', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '30', name: 'Abdullah Waqas', fatherName: 'Muhammad Waqas', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '29', name: 'Abrish Fatima', fatherName: 'Ali Haider', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '18', name: 'Anaya Fatima', fatherName: 'Muhammad Abid', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '38', name: 'Farheen Ijaz', fatherName: 'Muhammad Ijaz', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '23', name: 'Humaira Nasir', fatherName: 'Nasir Hayat', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '32', name: 'Mirha Waqas', fatherName: 'Muhammad Waqas', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '35', name: 'Mohsin Hassan', fatherName: 'Muhammad Hassan', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '06', name: 'Rayyan Naveed', fatherName: 'Hafiz Naveed', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '12', name: 'Sanaya Asad', fatherName: 'Muhammad Asad', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '28', name: 'Shahveer Zia', fatherName: 'Muhammad Zia', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '31', name: 'Shazan Fahad', fatherName: 'Fahad Naseer', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '11', name: 'Shazil Zaman', fatherName: 'Muhammad Zaman', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '25', name: 'Taha Nadeem', fatherName: 'Muhammad Nadeem', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '24', name: 'Umee Ammara', fatherName: 'Muhammad Nadeem', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '1st', roll: '13', name: 'Wahaj Waheed', fatherName: 'Muhammad Waheed', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '2nd', roll: '33', name: 'Azan Faisal', fatherName: 'Faisal Shameem', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '2nd', roll: '21', name: 'Irha Umer', fatherName: 'Muhammad Umer', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '2nd', roll: '34', name: 'Syeda Ishal', fatherName: 'Juneed', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '3rd', roll: '17', name: 'Aiza Faisal', fatherName: 'Muhammad Faisal', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'Nursery (NUR)', position: '4th', roll: '26', name: 'Hooria Naz', fatherName: 'Abdul Manan', marks: '247 / 250', percentage: '98.8%', grade: 'A+' },
+
+    // KG (KG) — Position Holders • Final-term exam (Session 2026)
+    { className: 'KG (KG)', position: '1st', roll: '07', name: 'Abdul Hadi', fatherName: 'Jamshaid Iqbal', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '04', name: 'Aiman Shahid', fatherName: 'Muhammad Shahid', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '24', name: 'Ali Musa', fatherName: 'Shahbaz Ali', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '14', name: 'Aroofa Noor', fatherName: 'Muhammad Asim Mirza', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '05', name: 'Ayat Noor', fatherName: 'Abdul Jabbar', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '20', name: 'Hadia Mudassar', fatherName: 'Mudassar Iqbal', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '06', name: 'Haris Ahmad', fatherName: 'Abdul Raof', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '17', name: 'Ibtasam', fatherName: 'Zahid Rasool', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '16', name: 'Muhammad Ahamd', fatherName: 'Allah Dita', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '08', name: 'Muhammad Shahraan Hassan', fatherName: 'Hassan Ali', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '19', name: 'Muhammad Taha', fatherName: 'Abdul Ghafar', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '02', name: 'Musa Faisal', fatherName: 'Faisal Imran', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '09', name: 'Noor Fatima', fatherName: 'Faisal Iqbal', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '15', name: 'Syeda Saliha Shakeel', fatherName: 'Syed Shakeel Hussain', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '11', name: 'Syeda Zahra Zafar', fatherName: 'Syed Zafar Iqbal', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '23', name: 'Tahreem Fatima', fatherName: 'Muhammad Asif', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '22', name: 'Umar Haroon', fatherName: 'Muhammad Haroon', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '1st', roll: '18', name: 'Usman Hider', fatherName: 'Afshan Ali', marks: '250 / 250', percentage: '100%', grade: 'A+' },
+    { className: 'KG (KG)', position: '2nd', roll: '27', name: 'Noor Fatima', fatherName: 'Muhammad Akram', marks: '249 / 250', percentage: '99.6%', grade: 'A+' },
+    { className: 'KG (KG)', position: '3rd', roll: '03', name: 'Zeemal Fatima', fatherName: 'Muhammad Tanveer', marks: '248 / 250', percentage: '99.2%', grade: 'A+' },
+    { className: 'KG (KG)', position: '4th', roll: '29', name: 'Abdullah', fatherName: 'Sajjid Ali', marks: '245 / 250', percentage: '98%', grade: 'A+' },
+    { className: 'KG (KG)', position: '4th', roll: '25', name: 'Sameer', fatherName: 'Ahmad', marks: '245 / 250', percentage: '98%', grade: 'A+' },
+
+    // Grade 1 (G-01) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Grade 1 (G-01)', position: '1st', roll: '09', name: 'Asma Hayat', fatherName: 'Zafar Hayat', marks: '350 / 350', percentage: '100%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '1st', roll: '20', name: 'Hania Mueed', fatherName: 'Abdul Mueed', marks: '350 / 350', percentage: '100%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '1st', roll: '01', name: 'Muhammad Shamas Qamar', fatherName: 'Basharat Ul Qamar', marks: '350 / 350', percentage: '100%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '1st', roll: '05', name: 'Ume Rubab', fatherName: 'Sajid Ali', marks: '350 / 350', percentage: '100%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '1st', roll: '03', name: 'Unzila Fatima', fatherName: 'Afzaal Ul Qamar', marks: '350 / 350', percentage: '100%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '2nd', roll: '12', name: 'Arooj Fatima', fatherName: 'Akhtar Ali', marks: '349 / 350', percentage: '99.7%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '2nd', roll: '21', name: 'Mirha Fatima', fatherName: 'M Abdullah', marks: '349 / 350', percentage: '99.7%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '2nd', roll: '17', name: 'Muhammad Ibrahim', fatherName: 'Mazhar Ali', marks: '349 / 350', percentage: '99.7%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '3rd', roll: '23', name: 'Ali Ramzan', fatherName: 'M Ramzan', marks: '341 / 350', percentage: '97.4%', grade: 'A+' },
+    { className: 'Grade 1 (G-01)', position: '4th', roll: '26', name: 'Muhammad Ahsaan', fatherName: 'M Boota', marks: '339 / 350', percentage: '96.9%', grade: 'A+' },
+
+    // Grade 2 (G-02) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Grade 2 (G-02)', position: '1st', roll: '02', name: 'Syeda Zainab Zafar', fatherName: 'Syed Zafar Iqbal', marks: '360 / 360', percentage: '100%', grade: 'A+' },
+    { className: 'Grade 2 (G-02)', position: '2nd', roll: '04', name: 'Yahya Usama', fatherName: 'M Usama Zaheer', marks: '359 / 360', percentage: '99.7%', grade: 'A+' },
+    { className: 'Grade 2 (G-02)', position: '3rd', roll: '05', name: 'Muhammad Mahad Umar', fatherName: 'M Umar Shahzad', marks: '357 / 360', percentage: '99.2%', grade: 'A+' },
+    { className: 'Grade 2 (G-02)', position: '4th', roll: '20', name: 'Arsla Hammad', fatherName: 'Hammad Zahoor', marks: '356 / 360', percentage: '98.9%', grade: 'A+' },
+
+    // Grade 3 (G-03) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Grade 3 (G-03)', position: '1st', roll: '06', name: 'Syeda Fatima Zafar', fatherName: 'Syed Zafar Iqbal', marks: '358 / 360', percentage: '99.4%', grade: 'A+' },
+    { className: 'Grade 3 (G-03)', position: '2nd', roll: '18', name: 'Areefa Fatima', fatherName: 'Qaisar Shahbaz', marks: '357 / 360', percentage: '99.2%', grade: 'A+' },
+    { className: 'Grade 3 (G-03)', position: '2nd', roll: '20', name: 'Wali Amjad', fatherName: 'Amjad Hussain', marks: '357 / 360', percentage: '99.2%', grade: 'A+' },
+    { className: 'Grade 3 (G-03)', position: '3rd', roll: '05', name: 'Aima Zahid', fatherName: 'M Zahid', marks: '353 / 360', percentage: '98.1%', grade: 'A+' },
+    { className: 'Grade 3 (G-03)', position: '4th', roll: '19', name: 'Aliyan Naveed', fatherName: 'Naveed Ahmad', marks: '351 / 360', percentage: '97.5%', grade: 'A+' }
   ],
 
   closingSlide: {

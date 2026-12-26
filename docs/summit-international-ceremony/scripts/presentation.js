@@ -92,7 +92,43 @@
       });
     });
 
-    // 5. Closing Celebration Slide
+    // 5. Students (grouped by class, 6 students per slide)
+    const STUDENTS_PER_SLIDE = 6;
+    const studentList = cfg.students || [];
+    const classBuckets = [];
+    studentList.forEach((student) => {
+      const cls = student.className || 'Student Achievers';
+      const lastBucket = classBuckets[classBuckets.length - 1];
+      if (lastBucket && lastBucket.className === cls) {
+        lastBucket.items.push(student);
+      } else {
+        classBuckets.push({ className: cls, items: [student] });
+      }
+    });
+
+    classBuckets.forEach((bucket) => {
+      const totalBatches = Math.ceil(bucket.items.length / STUDENTS_PER_SLIDE);
+      for (let i = 0; i < bucket.items.length; i += STUDENTS_PER_SLIDE) {
+        const group = bucket.items.slice(i, i + STUDENTS_PER_SLIDE);
+        const batchNum = Math.floor(i / STUDENTS_PER_SLIDE) + 1;
+        deck.push({
+          type: 'students',
+          sectionLabel: `Students • ${bucket.className}`,
+          overviewTitle: `${bucket.className} (${i + 1}–${i + group.length})`,
+          overviewSub: group.map((s) => s.name).join(', '),
+          data: {
+            title: `${bucket.className} — Position Holders`,
+            kicker:
+              totalBatches > 1
+                ? `★ Student Achievers • Group ${batchNum} of ${totalBatches}`
+                : '★ Student Achievers',
+            students: group
+          }
+        });
+      }
+    });
+
+    // 6. Closing Celebration Slide
     if (cfg.closingSlide) {
       deck.push({
         type: 'closing',
@@ -212,6 +248,78 @@
             ${(closing.chips || [])
               .map((chip) => `<span class="meta-chip">${escapeHtml(chip)}</span>`)
               .join('')}
+          </div>
+        </div>
+      `;
+      return el;
+    }
+
+    if (slideObj.type === 'students') {
+      const groupData = slideObj.data;
+      const cardsHtml = (groupData.students || [])
+        .map((st, idx) => {
+          const animIdx = Math.min(6, idx + 1);
+          const posLower = (st.position || '').toLowerCase();
+          const rankClass =
+            posLower.startsWith('1')
+              ? 'rank-badge--1st'
+              : posLower.startsWith('2')
+                ? 'rank-badge--2nd'
+                : posLower.startsWith('3')
+                  ? 'rank-badge--3rd'
+                  : 'rank-badge--4th';
+
+          if (st.photo) {
+            const metaParts = [st.position ? `${st.position} Position` : '', st.className, st.award].filter(Boolean);
+            return `
+              <article class="student-card" data-anim="${animIdx}">
+                <div class="student-photo-wrap">
+                  ${renderPortraitMarkup(st)}
+                </div>
+                <div class="student-info">
+                  <h2 class="student-name">${escapeHtml(st.name)}</h2>
+                  ${metaParts.length ? `<p class="student-meta">${escapeHtml(metaParts.join(' • '))}</p>` : ''}
+                </div>
+              </article>
+            `;
+          }
+
+          return `
+            <article class="student-card student-card--merit" data-anim="${animIdx}">
+              <div class="student-card-top">
+                <span class="rank-badge ${rankClass}">${escapeHtml(st.position || 'Merit')} Position</span>
+                <div class="student-top-tags">
+                  ${st.roll ? `<span class="roll-chip">Roll ${escapeHtml(st.roll)}</span>` : ''}
+                  ${st.grade ? `<span class="grade-chip">${escapeHtml(st.grade)}</span>` : ''}
+                </div>
+              </div>
+
+              <div class="student-merit-body">
+                <h2 class="student-name student-name--prominent">${escapeHtml(st.name)}</h2>
+                ${st.fatherName ? `<p class="student-father"><span>Father:</span> ${escapeHtml(st.fatherName)}</p>` : ''}
+              </div>
+
+              <div class="student-score-row">
+                ${st.marks ? `<div class="score-pill"><span class="score-label">Marks</span><span class="score-val">${escapeHtml(st.marks)}</span></div>` : ''}
+                ${st.percentage ? `<div class="score-pill"><span class="score-label">Score</span><span class="score-val score-val--gold">${escapeHtml(st.percentage)}</span></div>` : ''}
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+
+      el.innerHTML = `
+        <div class="ceremony-card students-layout">
+          <div class="corner-ornament-tr"></div>
+          <div class="corner-ornament-bl"></div>
+
+          <div class="students-header" data-anim="1">
+            <span class="students-kicker">${escapeHtml(groupData.kicker)}</span>
+            <h1 class="students-title">${escapeHtml(groupData.title)}</h1>
+          </div>
+
+          <div class="students-grid">
+            ${cardsHtml}
           </div>
         </div>
       `;
