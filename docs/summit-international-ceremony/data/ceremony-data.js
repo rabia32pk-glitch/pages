@@ -486,6 +486,12 @@ window.CEREMONY_DATA = {
     { className: 'Grade 3 (G-03)', position: '3rd', roll: '05', name: 'Aima Zahid', fatherName: 'M Zahid', marks: '353 / 360', percentage: '98.1%', grade: 'A+' },
     { className: 'Grade 3 (G-03)', position: '4th', roll: '19', name: 'Aliyan Naveed', fatherName: 'Naveed Ahmad', marks: '351 / 360', percentage: '97.5%', grade: 'A+' },
 
+    // Grade 4 (G-04) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Grade 4 (G-04)', position: '1st', roll: '01', name: 'Hafiza Minsa Imran', fatherName: 'M Imran', marks: '399 / 400', percentage: '99.8%', grade: 'A+' },
+    { className: 'Grade 4 (G-04)', position: '2nd', roll: '13', name: 'Aima Safdar', fatherName: 'M Safdar', marks: '392 / 400', percentage: '98%', grade: 'A+' },
+    { className: 'Grade 4 (G-04)', position: '3rd', roll: '08', name: 'Laviza Fatima', fatherName: 'M Nadeem', marks: '391 / 400', percentage: '97.8%', grade: 'A+' },
+    { className: 'Grade 4 (G-04)', position: '4th', roll: '16', name: 'Asjal Hayat', fatherName: 'Abid Farooq', marks: '386 / 400', percentage: '96.5%', grade: 'A+' },
+
     // Grade 5 (G-05) — Position Holders • Final-term exam (Session 2026)
     { className: 'Grade 5 (G-05)', position: '1st', roll: '02', name: 'Eshaal Usama', fatherName: 'M Usama Zaheer', marks: '394 / 400', percentage: '98.5%', grade: 'A+' },
     { className: 'Grade 5 (G-05)', position: '2nd', roll: '08', name: 'Mehak Fatima', fatherName: 'M Boota', marks: '392 / 400', percentage: '98%', grade: 'A+' },
