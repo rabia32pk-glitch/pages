@@ -484,7 +484,38 @@ window.CEREMONY_DATA = {
     { className: 'Grade 3 (G-03)', position: '2nd', roll: '18', name: 'Areefa Fatima', fatherName: 'Qaisar Shahbaz', marks: '357 / 360', percentage: '99.2%', grade: 'A+' },
     { className: 'Grade 3 (G-03)', position: '2nd', roll: '20', name: 'Wali Amjad', fatherName: 'Amjad Hussain', marks: '357 / 360', percentage: '99.2%', grade: 'A+' },
     { className: 'Grade 3 (G-03)', position: '3rd', roll: '05', name: 'Aima Zahid', fatherName: 'M Zahid', marks: '353 / 360', percentage: '98.1%', grade: 'A+' },
-    { className: 'Grade 3 (G-03)', position: '4th', roll: '19', name: 'Aliyan Naveed', fatherName: 'Naveed Ahmad', marks: '351 / 360', percentage: '97.5%', grade: 'A+' }
+    { className: 'Grade 3 (G-03)', position: '4th', roll: '19', name: 'Aliyan Naveed', fatherName: 'Naveed Ahmad', marks: '351 / 360', percentage: '97.5%', grade: 'A+' },
+
+    // Grade 5 (G-05) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Grade 5 (G-05)', position: '1st', roll: '02', name: 'Eshaal Usama', fatherName: 'M Usama Zaheer', marks: '394 / 400', percentage: '98.5%', grade: 'A+' },
+    { className: 'Grade 5 (G-05)', position: '2nd', roll: '08', name: 'Mehak Fatima', fatherName: 'M Boota', marks: '392 / 400', percentage: '98%', grade: 'A+' },
+    { className: 'Grade 5 (G-05)', position: '3rd', roll: '13', name: 'Muhammad Tayyab', fatherName: 'Tassaduq Hussain', marks: '391 / 400', percentage: '97.8%', grade: 'A+' },
+    { className: 'Grade 5 (G-05)', position: '4th', roll: '05', name: 'Ayat Amjad', fatherName: 'Amjad Hussain', marks: '385 / 400', percentage: '96.3%', grade: 'A+' },
+
+    // Grade 6 (G-06) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Grade 6 (G-06)', position: '1st', roll: '06', name: 'Muhammad Mughees Sajid', fatherName: 'Sajid Hussain', marks: '445 / 450', percentage: '98.9%', grade: 'A+' },
+    { className: 'Grade 6 (G-06)', position: '1st', roll: '01', name: 'Yashfa Habib', fatherName: 'Usama Habib', marks: '445 / 450', percentage: '98.9%', grade: 'A+' },
+    { className: 'Grade 6 (G-06)', position: '2nd', roll: '10', name: 'Muhammad Ahsan Boota', fatherName: 'M Boota', marks: '442 / 450', percentage: '98.2%', grade: 'A+' },
+    { className: 'Grade 6 (G-06)', position: '3rd', roll: '07', name: 'Talha Imran', fatherName: 'M Imran Afridi', marks: '434 / 450', percentage: '96.4%', grade: 'A+' },
+    { className: 'Grade 6 (G-06)', position: '4th', roll: '09', name: 'Abdul Mueez', fatherName: 'Abdul Basit', marks: '432 / 450', percentage: '96%', grade: 'A+' },
+
+    // Grade 7 (G-07) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Grade 7 (G-07)', position: '1st', roll: '12', name: 'Ahmad Ayan Abdullah', fatherName: 'Ahmad Saleem', marks: '424 / 450', percentage: '94.2%', grade: 'A+' },
+    { className: 'Grade 7 (G-07)', position: '2nd', roll: '01', name: 'Muhammad Mamoon Rehman', fatherName: 'M Rizwan Khalid', marks: '409 / 450', percentage: '90.9%', grade: 'A+' },
+    { className: 'Grade 7 (G-07)', position: '3rd', roll: '13', name: 'Saweira Khan', fatherName: 'Mian Khan', marks: '407 / 450', percentage: '90.4%', grade: 'A+' },
+    { className: 'Grade 7 (G-07)', position: '4th', roll: '07', name: 'Abdul Manan', fatherName: 'M Tanveer', marks: '400 / 450', percentage: '88.9%', grade: 'A' },
+
+    // Pre-9th (PRE-9) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Pre-9th (PRE-9)', position: '1st', roll: '01', name: 'Saim Ramzan', fatherName: 'M Ramzan', marks: '244 / 260', percentage: '93.8%', grade: 'A+' },
+    { className: 'Pre-9th (PRE-9)', position: '2nd', roll: '02', name: 'Saim Imran', fatherName: 'M Imran Afridi', marks: '218 / 260', percentage: '83.8%', grade: 'A' },
+    { className: 'Pre-9th (PRE-9)', position: '3rd', roll: '05', name: 'Muhammad Ali', fatherName: 'Gulam Qadir', marks: '217 / 260', percentage: '83.5%', grade: 'A' },
+    { className: 'Pre-9th (PRE-9)', position: '4th', roll: '04', name: 'Ahsan Fareed', fatherName: 'Nazar Fareed', marks: '209 / 260', percentage: '80.4%', grade: 'A' },
+
+    // Grade 9 - Girls (G-09) — Position Holders • Final-term exam (Session 2026)
+    { className: 'Grade 9 - Girls (G-09)', position: '1st', roll: '04', name: 'Sara Imran', fatherName: 'M Imran', marks: '282 / 290', percentage: '97.2%', grade: 'A+' },
+    { className: 'Grade 9 - Girls (G-09)', position: '2nd', roll: '13', name: 'Sadia Khan', fatherName: 'Haji M Khan', marks: '273 / 290', percentage: '94.1%', grade: 'A+' },
+    { className: 'Grade 9 - Girls (G-09)', position: '3rd', roll: '02', name: 'Noor-ul-Huda', fatherName: 'Tasadduq Hussain', marks: '272 / 290', percentage: '93.8%', grade: 'A+' },
+    { className: 'Grade 9 - Girls (G-09)', position: '4th', roll: '01', name: 'Bakhth Awar Salman', fatherName: 'Syed Salman Shah', marks: '261 / 290', percentage: '90%', grade: 'A+' }
   ],
 
   closingSlide: {
