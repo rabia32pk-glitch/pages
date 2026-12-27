@@ -19,7 +19,39 @@ window.CEREMONY_DATA = {
   },
 
   /**
-   * 1. VICE PRINCIPAL (Shown right after the Opening Slide)
+   * 0. OPENING PPT SLIDES (Shown at the very start of the ceremony)
+   */
+  pptSlides: [
+    { title: 'Bismillah-ir-Rahman-ir-Rahim', image: 'assets/images/ppt-slides/slide-01.jpg' },
+    { title: 'Surah Hud (11:88)', image: 'assets/images/ppt-slides/slide-02.jpg' },
+    { title: 'Summit International School Campus', image: 'assets/images/ppt-slides/slide-03.jpg' },
+    { title: 'About the School', image: 'assets/images/ppt-slides/slide-04.jpg' },
+    { title: "Director's Vision — Advocate Hashaam Dogar", image: 'assets/images/ppt-slides/slide-05.jpg' },
+    { title: "Principal's Message", image: 'assets/images/ppt-slides/slide-06.jpg' },
+    { title: 'Vision', image: 'assets/images/ppt-slides/slide-07.jpg' },
+    { title: 'Mission', image: 'assets/images/ppt-slides/slide-08.jpg' },
+    { title: 'Values', image: 'assets/images/ppt-slides/slide-09.jpg' },
+    { title: 'Core Values', image: 'assets/images/ppt-slides/slide-10.jpg' },
+    { title: 'Examination & Assessment System', image: 'assets/images/ppt-slides/slide-11.jpg' },
+    { title: "Achievements & Students' Development", image: 'assets/images/ppt-slides/slide-12.jpg' }
+  ],
+
+  /**
+   * 0.5 FACULTY GROUP PHOTO (Shown right after the PPT slides)
+   */
+  facultyGroup: {
+    kicker: 'Summit International School • Lal Qila Campus, Pakpattan',
+    title: 'Our Leadership & Dedicated Faculty',
+    subtitle: 'Annual Result Day & Graduation Ceremony — Celebrating Excellence Together',
+    photo: 'assets/images/members/faculty-group.jpg',
+    chips: [
+      'Academic Session 2025 – 2026',
+      'Honoring Our Educators'
+    ]
+  },
+
+  /**
+   * 1. VICE PRINCIPAL (Shown right after the Faculty Group Photo)
    */
   vicePrincipal: {
     name: 'Azhar Shah Gellani',

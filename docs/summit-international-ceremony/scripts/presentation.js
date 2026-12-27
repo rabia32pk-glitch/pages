@@ -50,16 +50,37 @@
   function buildSlidesDeck(cfg) {
     const deck = [];
 
-    // 1. Opening Hero Slide
-    deck.push({
-      type: 'hero',
-      sectionLabel: 'Ceremony Opening',
-      overviewTitle: cfg.eventInfo.eventTitle,
-      overviewSub: cfg.eventInfo.schoolName,
-      data: cfg.eventInfo
+    // 1. Opening PPT Slides (1–12)
+    (cfg.pptSlides || []).forEach((ppt, idx) => {
+      deck.push({
+        type: 'ppt',
+        sectionLabel: `School Presentation • ${idx + 1} / ${cfg.pptSlides.length}`,
+        overviewTitle: ppt.title || `Presentation Slide ${idx + 1}`,
+        overviewSub: cfg.eventInfo.schoolName,
+        data: ppt
+      });
     });
 
-    // 2. Vice Principal Slide
+    // 2. Faculty Group Photo Slide
+    if (cfg.facultyGroup) {
+      deck.push({
+        type: 'group',
+        sectionLabel: 'Leadership & Faculty',
+        overviewTitle: cfg.facultyGroup.title || 'Our Dedicated Faculty',
+        overviewSub: cfg.eventInfo.eventTitle,
+        data: cfg.facultyGroup
+      });
+    } else {
+      deck.push({
+        type: 'hero',
+        sectionLabel: 'Ceremony Opening',
+        overviewTitle: cfg.eventInfo.eventTitle,
+        overviewSub: cfg.eventInfo.schoolName,
+        data: cfg.eventInfo
+      });
+    }
+
+    // 3. Vice Principal Slide
     if (cfg.vicePrincipal) {
       deck.push({
         type: 'leadership',
@@ -188,6 +209,47 @@
   function createSlideElement(slideObj) {
     const el = document.createElement('section');
     el.className = `slide slide--${slideObj.type}`;
+
+    if (slideObj.type === 'ppt') {
+      const ppt = slideObj.data;
+      el.innerHTML = `
+        <div class="ceremony-card ppt-layout">
+          <div class="corner-ornament-tr"></div>
+          <div class="corner-ornament-bl"></div>
+          <div class="ppt-frame" data-anim="1">
+            <img src="${escapeHtml(ppt.image)}" alt="${escapeHtml(ppt.title || 'Presentation Slide')}" />
+          </div>
+        </div>
+      `;
+      return el;
+    }
+
+    if (slideObj.type === 'group') {
+      const grp = slideObj.data;
+      el.innerHTML = `
+        <div class="ceremony-card group-layout">
+          <div class="corner-ornament-tr"></div>
+          <div class="corner-ornament-bl"></div>
+
+          <div class="group-header" data-anim="1">
+            <span class="students-kicker">${escapeHtml(grp.kicker || data.eventInfo.schoolName)}</span>
+            <h1 class="group-title">${escapeHtml(grp.title)}</h1>
+            ${grp.subtitle ? `<p class="group-subtitle">${escapeHtml(grp.subtitle)}</p>` : ''}
+          </div>
+
+          <div class="group-photo-frame" data-anim="2">
+            <img src="${escapeHtml(grp.photo)}" alt="${escapeHtml(grp.title)}" />
+          </div>
+
+          ${(grp.chips || []).length ? `
+            <div class="hero-meta-row" data-anim="3">
+              ${grp.chips.map((c) => `<span class="meta-chip">${escapeHtml(c)}</span>`).join('')}
+            </div>
+          ` : ''}
+        </div>
+      `;
+      return el;
+    }
 
     if (slideObj.type === 'hero') {
       const info = slideObj.data;
@@ -427,6 +489,9 @@
 
     currentIndex = normalized;
     updateHeaderAndProgress();
+    if (window.innerWidth <= 900) {
+      window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+    }
 
     if (previousEl) {
       isTransitioning = true;

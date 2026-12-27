@@ -756,6 +756,94 @@ body {
 }
 
 /* ==========================================================================
+   PPT SLIDES & FACULTY GROUP PHOTO SLIDE
+   ========================================================================== */
+
+.ppt-layout {
+  padding: clamp(12px, 1.8vw, 24px);
+  align-items: center;
+  justify-content: center;
+}
+
+.ppt-frame {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(250, 227, 146, 0.32);
+  background: rgba(4, 11, 26, 0.65);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ppt-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.group-layout {
+  justify-content: space-between;
+  align-items: center;
+  gap: clamp(10px, 1.4vh, 18px);
+  padding: clamp(18px, 2.4vw, 34px) clamp(20px, 3vw, 44px);
+  text-align: center;
+}
+
+.group-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.group-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.4vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  background: linear-gradient(90deg, #fae392, #fff8dc, #d4af37);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.group-subtitle {
+  font-family: var(--font-serif);
+  font-size: clamp(0.95rem, 1.35vw, 1.25rem);
+  font-style: italic;
+  color: var(--ivory-muted);
+}
+
+.group-photo-frame {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  border-radius: 18px;
+  padding: 5px;
+  background: linear-gradient(145deg, rgba(250, 227, 146, 0.75), rgba(212, 175, 55, 0.35));
+  box-shadow: 0 22px 58px rgba(0, 0, 0, 0.58);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.group-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 13px;
+  background: #060f24;
+  display: block;
+}
+
+/* ==========================================================================
    STUDENTS 6-PER-SLIDE SPOTLIGHT GRID
    ========================================================================== */
 
@@ -891,6 +979,7 @@ body {
 
 .student-card-top {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
@@ -1257,32 +1346,230 @@ body {
 }
 
 @media (max-width: 900px) {
-  .member-layout {
-    grid-template-columns: 1fr;
-    gap: 18px;
-    overflow-y: auto;
-    padding-right: 4px;
-  }
-
-  .students-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: auto;
+  html,
+  body {
+    height: auto;
+    min-height: 100dvh;
+    overflow-x: hidden;
     overflow-y: auto;
   }
 
-  .student-photo-wrap {
-    min-height: 120px;
+  .app-shell {
+    height: auto;
+    min-height: 100dvh;
+    padding: 12px 14px 90px;
   }
 
-  .portrait-frame {
-    width: 175px;
+  .ceremony-header {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 10px;
+  }
+
+  .brand-logo-wrap {
+    width: 40px;
+    height: 40px;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .section-pill {
+    padding: 5px 12px;
+    font-size: 0.72rem;
+    max-width: 72%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .slide-stage {
+    flex: 1 0 auto;
+    align-items: flex-start;
+    padding: 14px 0 12px;
+  }
+
+  .slide {
+    height: auto;
+    max-height: none;
   }
 
   .ceremony-card {
-    padding: 22px;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    justify-content: flex-start;
+    padding: 20px 16px;
+    border-radius: 20px;
+  }
+
+  .ceremony-card::before,
+  .ceremony-card::after,
+  .corner-ornament-tr,
+  .corner-ornament-bl {
+    width: 36px;
+    height: 36px;
+  }
+
+  .ceremony-card::before { top: 8px; left: 8px; }
+  .ceremony-card::after { bottom: 8px; right: 8px; }
+  .corner-ornament-tr { top: 8px; right: 8px; }
+  .corner-ornament-bl { bottom: 8px; left: 8px; }
+
+  .ppt-layout {
+    padding: 10px;
+  }
+
+  .ppt-frame {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .group-layout {
+    padding: 18px 14px;
+    gap: 12px;
+  }
+
+  .group-photo-frame {
+    flex: none;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .member-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    height: auto;
+    overflow: visible;
+    align-items: start;
+  }
+
+  .portrait-frame {
+    width: min(210px, 58vw);
+  }
+
+  .details-column {
+    min-width: 0;
+    gap: 12px;
+  }
+
+  .info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .info-tile {
+    min-width: 0;
+    word-break: break-word;
+  }
+
+  .highlights-list {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .students-layout {
+    padding: 18px 14px;
+    gap: 14px;
+  }
+
+  .students-grid {
+    flex: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    gap: 12px;
+    overflow: visible;
+  }
+
+  .student-card,
+  .student-card--merit {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .student-photo-wrap {
+    flex: none;
+    aspect-ratio: 4 / 3;
+    min-height: 120px;
+  }
+
+  .student-merit-body {
+    flex: none;
+    padding: 6px 2px;
+  }
+
+  .student-name--prominent {
+    font-size: 1.05rem;
+    word-break: break-word;
+  }
+
+  .student-score-row {
+    gap: 6px;
+  }
+
+  .score-pill {
+    padding: 6px 8px;
+    min-width: 0;
+  }
+
+  .control-bar {
+    bottom: 12px;
+    padding: 6px 10px;
+    gap: 6px;
+    max-width: calc(100vw - 20px);
+  }
+
+  .control-bar.is-idle {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(-50%) translateY(0);
   }
 
   .ctrl-label {
     display: none;
+  }
+
+  .overview-modal {
+    padding: 12px;
+  }
+
+  .overview-grid {
+    grid-template-columns: 1fr;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .brand-school {
+    font-size: 0.88rem;
+    letter-spacing: 0.08em;
+  }
+
+  .brand-event {
+    font-size: 0.68rem;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .students-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-name--prominent {
+    font-size: 1.18rem;
+  }
+
+  .hero-meta-row {
+    gap: 8px;
+  }
+
+  .meta-chip {
+    font-size: 0.78rem;
+    padding: 7px 14px;
   }
 }
