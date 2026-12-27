@@ -25,7 +25,6 @@ window.CEREMONY_DATA = {
     { title: 'Bismillah-ir-Rahman-ir-Rahim', image: 'assets/images/ppt-slides/slide-01.jpg' },
     { title: 'Surah Hud (11:88)', image: 'assets/images/ppt-slides/slide-02.jpg' },
     { title: 'Summit International School Campus', image: 'assets/images/ppt-slides/slide-03.jpg' },
-    { title: 'About the School', image: 'assets/images/ppt-slides/slide-04.jpg' },
     { title: "Director's Vision — Advocate Hashaam Dogar", image: 'assets/images/ppt-slides/slide-05.jpg' },
     { title: "Principal's Message", image: 'assets/images/ppt-slides/slide-06.jpg' },
     { title: 'Vision', image: 'assets/images/ppt-slides/slide-07.jpg' },
